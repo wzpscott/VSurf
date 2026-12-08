@@ -5,9 +5,9 @@
 > <sup>1</sup> The Hong Kong University of Science and Technology<br>
 > <sup>2</sup> Nanjing University
 
-[🌐 Project Page](https://v-surf.github.io/) · [📄 Paper](https://arxiv.org/abs/2612.10398) · [🤗 Hugging Face]() (coming soon)
+[🌐 Project Page](https://v-surf.github.io/) · [📄 Paper](https://arxiv.org/abs/2612.10398) · [🤗 Hugging Face](https://huggingface.co/papers/2612.10398)
 
-**Code coming soon.**
+**Code and Hugging Face demo coming soon.**
 
 ![VSurf teaser showing feed-forward surface reconstruction and examples from in-the-wild scenes](assets/teaser.png)
 
