@@ -47,3 +47,14 @@ Chamfer distance is normalized by the ground-truth scene diagonal. F1 uses a thr
   year={2026}
 }
 ```
+
+## Acknowledgement
+
+We thank the authors of the projects below for sharing the research that VSurf builds on.
+
+- [VGGT](https://vgg-t.github.io/)
+- [Depth Anything 3](https://depth-anything-3.github.io/)
+- [MapAnything](https://map-anything.github.io/)
+- [π³ (Pi3)](https://yyfz.github.io/pi3/)
+- [VGGT-Ω](https://vggt-omega.github.io/)
+- [Surflo](https://anttwo.github.io/surflo/)
