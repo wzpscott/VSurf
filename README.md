@@ -1,10 +1,13 @@
 # VSurf: Feed-forward Visual Surface Learning with Structured Scene States
 
-[Zipeng Wang](https://wzpscott.github.io/), [Zehao Wu](https://openreview.net/profile?id=~Zehao_Wu7), and [Dan Xu](https://www.danxurgb.net/)
+> [Zipeng Wang](https://wzpscott.github.io/)<sup>1</sup>, [Zehao Wu](https://openreview.net/profile?id=~Zehao_Wu7)<sup>2</sup>, [Dan Xu](https://www.danxurgb.net/)<sup>1</sup>
+>
+> <sup>1</sup> The Hong Kong University of Science and Technology<br>
+> <sup>2</sup> Nanjing University
 
-[Project Page](https://v-surf.github.io/) · [Paper (PDF)](https://arxiv.org/pdf/2612.10398) · [arXiv](https://arxiv.org/abs/2612.10398)
+[🌐 Project Page](https://v-surf.github.io/) · [📄 Paper](https://arxiv.org/abs/2612.10398) · 🤗 Hugging Face (coming soon)
 
-**Code and Hugging Face demo coming soon.**
+**Code coming soon.**
 
 ![VSurf teaser showing feed-forward surface reconstruction and examples from in-the-wild scenes](assets/teaser.png)
 
