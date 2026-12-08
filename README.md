@@ -1,6 +1,6 @@
 # VSurf: Feed-forward Visual Surface Learning with Structured Scene States
 
-> [Zipeng Wang](https://wzpscott.github.io/)<sup>1</sup>, [Zehao Wu](https://openreview.net/profile?id=~Zehao_Wu7)<sup>2</sup>, [Dan Xu](https://www.danxurgb.net/)<sup>1</sup>
+> [Zipeng Wang](https://wzpscott.github.io/)<sup>1</sup>, [Zehao Wu](https://rutles4.github.io/)<sup>2</sup>, [Dan Xu](https://www.danxurgb.net/)<sup>1</sup>
 >
 > <sup>1</sup> The Hong Kong University of Science and Technology<br>
 > <sup>2</sup> Nanjing University
